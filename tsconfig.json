@@ -1,6 +1,6 @@
 {
   "compilerOptions": {
-    "target": "es2016",
+    "target": "es2020",
     "strict": true,
     "declaration": true,
     "skipLibCheck": true,
@@ -9,7 +9,6 @@
     "jsx": "preserve",
     "lib": ["esnext", "dom"],
     "module": "esnext",
-    "moduleResolution": "bundler",
-    "outDir": "./lib"
+    "moduleResolution": "bundler"
   }
 }
